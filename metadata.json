@@ -1,0 +1,5 @@
+{
+  "description": "متتبع وقت العمل الشخصي مع ميزات تسجيل الدخول/الخروج، التوقف المؤقت، والتحليلات.",
+  "requestFramePermissions": [],
+  "name": "TimyKeeper-multiuser"
+}
